@@ -1,2 +1,2 @@
 pycryptodome>=3.15
-jawa>=1.0
+jawa>=2.2
